@@ -1,4 +1,4 @@
-# ArinolaBank — Python Banking System Prototype
+# Python Banking System Prototype
 
 A command-line banking simulation modelling account management, transaction processing and role-based banking workflows.
 
@@ -19,4 +19,6 @@ python banking_system/main.py
 ```
 
 ## Scope and limitations
-Educational prototype only: use fictional data and credentials. Registration allows self-selected roles; monetary values use floats, JSON writes are non-atomic, and transaction descriptions are retained in plaintext. The customer information menu references an unimplemented method. The AI-generated `crypto_utils.py` includes experimental Fernet/RSA utilities and requires review; encryption at rest is not implemented. Production deployment would require stronger authorisation, decimal arithmetic, transactional storage, comprehensive validation, key management and automated tests.
+Registration allows self-selected roles; monetary values use floats, JSON writes are non-atomic, and transaction descriptions are retained in plaintext. 
+The customer information menu references an unimplemented method. 
+The AI-generated `crypto_utils.py` includes experimental Fernet/RSA utilities and requires review; encryption at rest is not implemented. 
